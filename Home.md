@@ -1,1 +1,3 @@
-Welcome to the lab wiki!
+Choose your language:
+* English
+* Русский
