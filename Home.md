@@ -12,3 +12,8 @@ All services have HTTP(S) APIs for making connectivity with partners and end use
 * resources with **CRUD** actions placed on **REST** routing map (with using **_method=delete** for **DELETE** action)
 * country identifiers is in **ISO Alpha-2** format (2 symbols)
 * currency identifiers is in **ISO 4217** format (3 symbols)
+
+**See also APIs specified by service:**
+* Premium SMS OTP API (One Time Payment)
+* Subscriptions API
+* Bulk SMS API
