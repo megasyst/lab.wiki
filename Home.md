@@ -1,6 +1,6 @@
 **Megasyst provide next services:**
 * Premium SMS (One Time Payments & Subscriptions)
-* Click & Pin Subscriptions
+* Click & PIN Subscriptions
 * Bulk SMS
 
 All services have HTTP(S) APIs for making connectivity with partners and end users (subscribers).
