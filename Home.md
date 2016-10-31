@@ -14,6 +14,6 @@ All services have HTTP(S) APIs for making connectivity with partners and end use
 * currency identifiers is in **ISO 4217** format (3 symbols)
 
 **See also APIs specified by service:**
-* Premium SMS OTP API (One Time Payment)
+* [Premium SMS OTP API (One Time Payment)](https://github.com/megasyst/lab/wiki/Premium-SMS-OTP-API-(One-Time-Payment))
 * Subscriptions API
 * Bulk SMS API
