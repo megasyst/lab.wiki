@@ -15,5 +15,5 @@ All services have HTTP(S) APIs for making connectivity with partners and end use
 
 **See also APIs specified by service:**
 * [Premium SMS OTP API (One Time Payment)](https://github.com/megasyst/lab/wiki/Premium-SMS-OTP-API-(One-Time-Payment))
-* Subscriptions API
+* [Subscriptions API](https://github.com/megasyst/lab/wiki/Subscriptions-API)
 * Bulk SMS API
