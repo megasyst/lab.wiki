@@ -39,11 +39,6 @@ You can use different endpoints for different projects as well common endpoint f
 * **state**, status of the payment (for example: "paid");
 * **updated_at**, time of last changes of the payment;
 
-**Available values of "state" parameter:**
-* **paid**
-* **rejected**
-* **waiting**
-
 **Available values of "service" parameter:**
 * **mobile_subscription_order**, subscription/unsubscription orders, and rebills of Subscriber;
 * **penalty**, deduction of funds due to fraud;
@@ -51,3 +46,9 @@ You can use different endpoints for different projects as well common endpoint f
 * **sms_billing_message**, MO SMS on Premium SMS service;
 * **sms_sending_message**, MT SMS as a reply message for MO SMS on Premium SMS service or as mailing message on Bulk SMS service;
 * **withdrawal**, withdrawal funds to your external account.
+
+**Available values of "state" parameter:**
+* **paid**
+* **rejected**
+* **waiting**
+
