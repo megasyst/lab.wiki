@@ -1,10 +1,10 @@
-Common algorithm:
+** Common algorithm: **
 * Subscriber see instructions for subscription and unsubscription, and service agreement on your landing page
 * Subscriber make confirmation of the subscription
 * We send notifications to your server about statuses and payments on this subscription
 * You give access to the service for the subscriber 
 
-Subscriptions separated by the confirmation method:
+** Subscriptions separated by the confirmation method: **
 * via Click on the landing page approved by the mobile provider
 * via filling PIN on your landing page
 * via MO SMS with a keyword configured in the project
