@@ -1,7 +1,7 @@
 **Common algorithm:**
 * Subscriber see instructions for subscription and unsubscription, and service agreement on your landing page
 * Subscriber make confirmation of the subscription
-* We send notifications to your server about statuses and payments on this subscription
+* We send [notifications](https://github.com/megasyst/lab/wiki/Asynchronous-notifications-about-payments-and-actions-of-subscribers) to your server about statuses and payments on this subscription
 * You give access to the service for the subscriber 
 
 **Subscriptions separated by the confirmation method:**
