@@ -37,7 +37,7 @@ You can use different endpoints for different projects as well common endpoint f
 * **quantity**, number of goods/services; 
 * **state**, status of the payment (for example: "paid");
 * **updated_at**, time of last changes of the payment;
-* **service*, identifier of the service (for example: "sms_billing_message");
+* **service**, identifier of the service (for example: "sms_billing_message");
 
 **Available values of "state" parameter:**
 * **paid**
