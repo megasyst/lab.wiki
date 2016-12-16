@@ -39,6 +39,8 @@ You can use different endpoints for different projects as well common endpoint f
 * **state**, status of the payment (for example: "paid");
 * **updated_at**, time of last changes of the payment;
 
+Also for every type of "service" we send additional parameters that you can see by links on values;
+
 **Available values of "service" parameter:**
 * **mobile_subscription_order**, subscription/unsubscription orders, and rebills of Subscriber;
 * **penalty**, deduction of funds due to fraud;
