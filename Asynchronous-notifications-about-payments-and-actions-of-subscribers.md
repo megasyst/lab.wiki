@@ -1,10 +1,13 @@
 **We provide common format of notifications for next events:**
-* receiving of paid or free MO SMS on Premium SMS service
-* receiving of DLR for paid MT SMS on Premium SMS service
-* receiving of DLR for paid MT SMS on Bulk SMS service
-* receiving of subscription orders and its statuses
-* receiving of unsubscription orders and its statuses
-* receiving of rebills and its statuses
+* receiving of paid or free MO SMS on Premium SMS service;
+* receiving of DLR for paid MT SMS on Premium SMS service;
+* receiving of DLR for paid MT SMS on Bulk SMS service;
+* receiving of subscription orders and its statuses;
+* receiving of unsubscription orders and its statuses;
+* receiving of rebills and its statuses;
+* making penalties due to fraud activity;
+* refilling funds on your account;
+* withdrawing funds to your external accounts;
 
 Please add IP **89.111.58.22** to your whitelist.
 
@@ -23,3 +26,28 @@ You can use different endpoints for different projects as well common endpoint f
 * **smpp**, via SMMP channel, set individually;
 * **smtp**, via sending a mail in which all the parameters of payment are stated;
 
+**Common parameters sent with a notification:**
+* **amount**, an amount of payment (positive value - crediting of your account, negative amount - debiting from your account);
+* **created_at**, time of payment creation;
+* **country**, 2-character identifier of a country (for example: "RU");
+* **currency**, 3-character identifier of a currency of payment (for example: "RUB");
+* **id**, unique identifier of payment (enumerated string);
+* **project**, identifier of a project;
+* **provider**, identifier of a mobile provider;
+* **quantity**, number of goods/services; 
+* **state**, status of the payment (for example: "paid");
+* **updated_at**, time of last changes of the payment;
+* **service*, identifier of the service (for example: "sms_billing_message");
+
+**Available values of "state" parameter:**
+* **paid**
+* **rejected**
+* **waiting**
+
+**Available values of "service" parameter:**
+* **mobile_subscription_order**, subscription/unsubscription orders, and rebills of Subscriber;
+* **penalty**, deduction of funds due to fraud;
+* **refill**, refill of your account;
+* **sms_billing_message**, MO SMS on Premium SMS service;
+* **sms_sending_message**, MT SMS as a reply message for MO SMS on Premium SMS service or as mailing message on Bulk SMS service;
+* **withdrawal**, withdrawal funds to your external account.
