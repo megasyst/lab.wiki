@@ -7,5 +7,7 @@
 * receiving of rebills and its statuses
 
 You can use different endpoints for different projects as well common endpoint for all notifications.
-On the reply of the notification we are wait from you status **HTTP 200**, or we will retry this request later.
+
+On the reply of the notification we are wait from you **HTTP 200** status, or we will retry this request later.
+
 Please add IP **89.111.58.22** to your whitelist.
