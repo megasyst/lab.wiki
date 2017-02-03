@@ -2,9 +2,11 @@
 * receiving of paid or free MO SMS on Premium SMS service;
 * receiving of DLR for paid MT SMS on Premium SMS service;
 * receiving of DLR for paid MT SMS on Bulk SMS service;
+* receiving of WEB/WAP One-Time Payments and its statuses;
 * receiving of subscription orders and its statuses;
 * receiving of unsubscription orders and its statuses;
 * receiving of rebills and its statuses;
+* making fees for paid services;
 * making penalties due to fraud activity;
 * refilling funds on your account;
 * withdrawing funds to your external accounts;
@@ -43,6 +45,7 @@ Also for every type of "service" we send additional parameters that you can see 
 
 **Available values of "service" parameter:**
 * **mobile_subscription_order**, subscription/unsubscription orders, and rebills of Subscriber;
+* **otp**, WEB/WAP One-Time payment;
 * **penalty**, deduction of funds due to fraud;
 * **refill**, refill of your account;
 * **sms_billing_message**, MO SMS on Premium SMS service;
