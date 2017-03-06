@@ -52,6 +52,9 @@ Also for every type of "service" we send additional parameters that you can see 
 * **withdrawal**, withdrawal funds to your external account.
 
 **Available values of "state" parameter:**
+* **complaint**
+* **free**
+* **overlimit**
 * **paid**
 * **rejected**
 * **waiting**
