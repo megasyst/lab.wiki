@@ -10,7 +10,7 @@
 
 * Customer see instructions for a purchase and service agreement on your landing page
 * Customer make a confirmation of the purchase
-* We send notifications to your server about the payment status 
+* We send [notifications](https://github.com/megasyst/lab/wiki/Asynchronous-notifications-about-payments-and-actions-of-subscribers) to your server about the payment status 
 * You give access to the service for the Customer
 
 **OTP via Premium SMS**
