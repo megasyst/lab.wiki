@@ -1,11 +1,10 @@
 **We provide common format of notifications for next events:**
-* receiving of paid or free MO SMS on Premium SMS service;
-* receiving of DLR for paid MT SMS on Premium SMS service;
+* receiving of paid or free MO SMS on OTP service with Premium SMS confirmation;
+* receiving of DLR for paid MT SMS on OTP service with Premium SMS confirmation;
+* receiving of payments on OTP service with Click/PIN/SMS-Reply/USSD confirmation;
 * receiving of DLR for paid MT SMS on Bulk SMS service;
-* receiving of WEB/WAP One-Time Payments and its statuses;
-* receiving of subscription orders and its statuses;
-* receiving of unsubscription orders and its statuses;
-* receiving of rebills and its statuses;
+* receiving of subscription and ubsubscription orders on Subscription service;
+* receiving of rebills on Subscription service;
 * making fees for paid services;
 * making penalties due to fraud activity;
 * refilling funds on your account;
@@ -13,7 +12,7 @@
 
 Please add IP **89.111.58.22** to your whitelist.
 
-On the reply of the notification we are wait from you **HTTP 200** status, or we will retry this request later.
+On the reply of the notification we are wait from you **HTTP 200** status otherwise we will retry this request later.
 
 You can use different endpoints for different projects as well common endpoint for all notifications.
 
@@ -45,11 +44,11 @@ Also for every type of "service" we send additional parameters that you can see 
 
 **Available values of "service" parameter:**
 * **mobile_subscription_order**, subscription/unsubscription orders, and rebills of Subscriber;
-* **otp**, WEB/WAP One-Time payment;
+* **otp**, OTP with Click/PIN/SMS-Reply/USSD confirmation;
 * **penalty**, deduction of funds due to fraud;
 * **refill**, refill of your account;
-* **sms_billing_message**, MO SMS on Premium SMS service;
-* **sms_sending_message**, MT SMS as a reply message for MO SMS on Premium SMS service or as mailing message on Bulk SMS service;
+* **sms_billing_message**, MO SMS on OTP service with confirmation via Premium SMS;
+* **sms_sending_message**, MT SMS as a reply message for MO SMS on OTP service with confirmation via Premium SMS or as mailing message on Bulk SMS service, or as MT SMS as rebill on Subscription service with confirmation via MO SMS;
 * **withdrawal**, withdrawal funds to your external account.
 
 **Available values of "state" parameter:**
