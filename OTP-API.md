@@ -1,4 +1,4 @@
-**OTP separated by the confirmation method:**
+**OTP service separated by the confirmation method:**
 
 * via Click on the landing page approved by the mobile provider
 * via filling PIN on your landing page
@@ -8,7 +8,7 @@
 
 **Main algorithm:**
 
-* Customer see instructions for a purchase, and service agreement on your landing page
+* Customer see instructions for a purchase and service agreement on your landing page
 * Customer make a confirmation of the purchase
 * We send notifications to your server about the payment status 
 * You give access to the service for the Customer
