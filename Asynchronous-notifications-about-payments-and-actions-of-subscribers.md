@@ -44,7 +44,7 @@ Also for every type of "service" we send additional parameters that you can see 
 
 **Available values of "service" parameter:**
 * **mobile_subscription_order**, subscription/unsubscription orders, and rebills of Subscriber;
-* **(otp)(https://github.com/megasyst/lab/wiki/Additional-notification-parameters-for-OTP-service)**, OTP with Click/PIN/SMS-Reply/USSD confirmation;
+* **[otp](https://github.com/megasyst/lab/wiki/Additional-notification-parameters-for-OTP-service)**, OTP with Click/PIN/SMS-Reply/USSD confirmation;
 * **penalty**, deduction of funds due to fraud;
 * **refill**, refill of your account;
 * **sms_billing_message**, MO SMS on OTP service with confirmation via Premium SMS;
