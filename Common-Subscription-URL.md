@@ -1,12 +1,11 @@
-Subscription URL is used to initialize the subscription (or unsubscription) process.
-You redirects the Subscriber to this URL, the process starts, we redirects the Subscriber back to your Callback URL.
+Subscription URL is used to initialize the subscription (or unsubscription) process. You redirects the Subscriber to this URL, the process starts, we redirects the Subscriber back to your [Callback URL]().
 
 **Subscription URL format:** 
 89.111.58.81/subscribe?project=...&msisdn=...&your_parameter1=...
 
 **Required parameters:**
-* **project**, string identifier configured to your service
+* **project**, string identifier configured for your service
 * **msisdn**, phone number of the Subscriber (usually not required if the Subscriber browse the service from him mobile provider's network)
 
-You can add any other parameters that we will add to Callback URL.
-For every project you can specify one parameter that we also will send in notification requests.
+You can add any other parameters that we will add to the callback request.
+For every project you can specify one parameter that we also will send in notification requests as **native_id**.
