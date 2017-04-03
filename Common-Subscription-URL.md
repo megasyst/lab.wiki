@@ -1,7 +1,8 @@
 Subscription URL is used to initialize the subscription (or unsubscription) process.
 You redirects the Subscriber to this URL, the process starts, we redirects the Subscriber back to your Callback URL.
 
-**Subscription URL format:** http://89.111.58.81/subscribe?project=...&msisdn=...&your_parameter1=...
+**Subscription URL format:** 
+89.111.58.81/subscribe?project=...&msisdn=...&your_parameter1=...
 
 **Required parameters:**
 * **project**, string identifier configured to your service
