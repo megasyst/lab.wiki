@@ -1,4 +1,4 @@
-Common algorithm:
+**Common algorithm:**
 * Subscriber see instructions for subscription and unsubscription, and service agreement on your landing page
 * Subscriber fill the MSISDN (if its needed for him IP range) and click the submit button
 * you redirects him to the [Subscription URL]()
