@@ -1,7 +1,7 @@
 **Subscription service separated by the confirmation method:**
 * via [Click](https://github.com/megasyst/lab/wiki/Subscription-via-click-on-the-landing-page-approved-by-the-mobile-provider) on the landing page approved by the mobile provider
 * via filling PIN on your landing page
-* [via MO SMS](https://github.com/megasyst/lab/wiki/Subscription-via-Premium-SMS) with a keyword configured in the project
+* via [MO SMS](https://github.com/megasyst/lab/wiki/Subscription-via-Premium-SMS) with a keyword configured in the project
 * via SMS reply on the welcome message
 * via USSD reply on the popup menu
 
