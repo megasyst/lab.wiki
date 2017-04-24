@@ -1,4 +1,4 @@
-If you choose a notification type from: http-get-with-reply, http-post-with-reply then you can send reply message just replying with a text content on the MO SMS notification.
+If you choose a notification type from: _http-get-with-reply_, _http-post-with-reply_ then you can send reply message just replying with a text content on the MO SMS notification.
 
 Otherwise you can use asynchronous method to sending of a reply.
 
@@ -19,8 +19,8 @@ Example
 -------
 
 Request: 
-> POST api.megasyst.com/sms/sending/messages.json
-> token=XXX&payment_id=YYY&body=Your+password+is+ZZZ 
+`POST api.megasyst.com/sms/sending/messages.json`
+`token=XXX&payment_id=YYY&body=Your+password+is+ZZZ `
 
 Response: 
-> {«success»:true}
+`{«success»:true}`
