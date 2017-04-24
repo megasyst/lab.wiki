@@ -32,7 +32,7 @@ You can use different endpoints for different projects as well common endpoint f
 * **created_at**, time of payment creation;
 * **country**, 2-character identifier of a country (for example: "RU");
 * **currency**, 3-character identifier of a currency of payment (for example: "RUB");
-* **id**, unique identifier of payment (enumerated string);
+* **id**, unique string identifier of payment;
 * **project**, identifier of a project;
 * **provider**, identifier of a mobile provider;
 * **quantity**, number of goods/services; 
