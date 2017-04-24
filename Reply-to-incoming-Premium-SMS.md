@@ -18,6 +18,8 @@ Format:
 Example
 -------
 
-Request: POST api.megasyst.com/sms/sending/messages.json?token=xxxxxxxxxxxxxxx&payment_id=12345678901234567890&body=Your+password+is+PaSsWoRd 
+Request: 
+> POST api.megasyst.com/sms/sending/messages.json?token=xxxxxxxxxxxxxxx&payment_id=12345678901234567890&body=Your+password+is+PaSsWoRd 
 
-Response: {«success»:true}
+Response: 
+> {«success»:true}
