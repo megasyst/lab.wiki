@@ -48,7 +48,7 @@ Also for every type of "service" we send additional parameters that you can see 
 * **penalty**, deduction of funds due to fraud;
 * **refill**, refill of your account;
 * **[sms_billing_message](https://github.com/megasyst/lab/wiki/Additional-parameters-of-notifications-in-Premium-SMS-service)**, MO SMS on OTP service with confirmation via Premium SMS;
-* **sms_sending_message**, MT SMS as a reply message for MO SMS on OTP service with confirmation via Premium SMS or as mailing message on Bulk SMS service, or as MT SMS as rebill on Subscription service with confirmation via MO SMS;
+* **[sms_sending_message](https://github.com/megasyst/lab/wiki/Additional-parameters-of-notifications-in-sending-of-a-reply-on-Premium-SMS-service)**, MT SMS as a reply message for MO SMS on OTP service with confirmation via Premium SMS or as mailing message on Bulk SMS service, or as MT SMS as rebill on Subscription service with confirmation via MO SMS;
 * **withdrawal**, withdrawal funds to your external account.
 
 **Available values of "state" parameter:**
