@@ -2,7 +2,7 @@ If you choose a notification type from: http-get-with-reply, http-post-with-repl
 
 Otherwise you can use asynchronous method to sending of a reply.
 
-Format of asynchronous request for sending a reply: 
+Format: 
 **POST api.megasyst.com/sms/sending/messages.json**
 
 **Request parameters:**
