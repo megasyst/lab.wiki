@@ -1,4 +1,4 @@
-For service="otp" we also send in "otp" key of a [notification object](https://github.com/megasyst/lab/wiki/Asynchronous-notifications-about-payments-and-actions-of-subscribers) next additional parameters:
+For _service=otp_ we send additional _otp_ object in a [notification object](https://github.com/megasyst/lab/wiki/Asynchronous-notifications-about-payments-and-actions-of-subscribers) that contains:
 * **body** - SMS body (for mode = sms)
 * **mode** - confirmation method (click, pin, sms, sms_reply, ussd_reply)
 * **msisdn** - phone number of the customer
