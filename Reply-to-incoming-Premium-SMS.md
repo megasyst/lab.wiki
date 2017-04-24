@@ -19,8 +19,10 @@ Example
 -------
 
 Request: 
+
 `POST api.megasyst.com/sms/sending/messages.json`
 `token=XXX&payment_id=YYY&body=Your+password+is+ZZZ `
 
 Response: 
+
 `{«success»:true}`
