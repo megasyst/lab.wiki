@@ -8,4 +8,4 @@
 * We redirect the Customer to the mobile provider confirmation URL;
 * Mobile provider redirects the Customer back to OTP API with confirmation status;
 * We redirect the Customer to your Callback URL with confirmation status;
-* We send asynchronous notifications to your Notification URL.
+* We send asynchronous [notifications](https://github.com/megasyst/lab/wiki/Asynchronous-notifications-about-payments-and-actions-of-subscribers) to your Notification URL.
