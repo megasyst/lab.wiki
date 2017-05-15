@@ -1,4 +1,4 @@
-`Subscription API URL` is used to initialize the subscription (or unsubscription) process. You redirect the Subscriber to this URL, the process starts, we [redirect](Callback-from-Subscription-process) the Subscriber back to your `Callback URL`.
+`Subscription URL` is used to initialize the subscription (or unsubscription) process. You redirect the Subscriber to this URL, the process starts, we [redirect](Callback-from-Subscription-process) the Subscriber back to your `Callback URL`.
 
 **Subscription URL format:** 
 
