@@ -5,4 +5,4 @@
 * [Bulk SMS API](Bulk-SMS-API)
 
 ***
-[Twitter channel](https://twitter.com/megasyst)
+* [Twitter channel](https://twitter.com/megasyst)
