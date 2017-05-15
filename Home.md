@@ -1,6 +1,6 @@
 **Megasyst provide next services:**
-* [OTP API (One-Time Payments / One-Time Purchases via Click / PIN / SMS / USSD)](https://github.com/megasyst/lab/wiki/OTP-API)
-* [Subscriptions API via Click / PIN / SMS / USSD](https://github.com/megasyst/lab/wiki/Subscriptions-API)
+* [OTP API](https://github.com/megasyst/lab/wiki/OTP-API) (One-Time Payments / One-Time Purchases via Click / PIN / SMS / USSD)
+* [Subscriptions API](https://github.com/megasyst/lab/wiki/Subscriptions-API) via Click / PIN / SMS / USSD
 * [Bulk SMS API](https://github.com/megasyst/lab/wiki/Bulk-SMS-API)
 
 All services have HTTP(S) APIs for making connectivity with partners and end users (subscribers).
