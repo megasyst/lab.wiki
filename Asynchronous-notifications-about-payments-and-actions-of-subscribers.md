@@ -10,9 +10,9 @@
 * refilling funds on your account;
 * withdrawing funds to your external accounts;
 
-Please add IP **89.111.58.22** to your whitelist.
+Please add IP **`89.111.58.22`** to your whitelist.
 
-On the reply of the notification we are wait from you **HTTP 200** status otherwise we will retry this request later.
+On the reply of the notification we are wait from you **`HTTP 200`** status otherwise we will retry this request later.
 
 You can use different endpoints for different projects as well common endpoint for all notifications.
 
