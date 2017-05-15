@@ -1,3 +1,6 @@
+### API
+* [Common details](/megasyst/lab/wiki)
+
 * [OTP API](OTP-API)
 
 * [Subscriptions API](Subscriptions-API)
