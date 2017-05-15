@@ -1,1 +1,1 @@
-[Twitter chanel](https://twitter.com/megasyst)
+[Twitter channel](https://twitter.com/megasyst)
