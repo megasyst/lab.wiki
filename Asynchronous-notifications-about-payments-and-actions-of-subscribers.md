@@ -43,13 +43,13 @@ You can use different endpoints for different projects as well common endpoint f
 Also for every type of "service" we send additional parameters that you can see by links on values;
 
 **Available values of "service" parameter:**
-* **mobile_subscription_order**, subscription/unsubscription orders, and rebills of Subscriber;
-* **[otp](https://github.com/megasyst/lab/wiki/Additional-parameters-of-notifications-in-OTP-service)**, OTP with Click/PIN/SMS-Reply/USSD confirmation;
-* **penalty**, deduction of funds due to fraud;
-* **refill**, refill of your account;
-* **[sms_billing_message](https://github.com/megasyst/lab/wiki/Additional-parameters-of-notifications-in-Premium-SMS-service)**, MO SMS on OTP service with confirmation via Premium SMS;
-* **[sms_sending_message](https://github.com/megasyst/lab/wiki/Additional-parameters-of-notifications-in-sending-of-a-reply-on-Premium-SMS-service)**, MT SMS as a reply message for MO SMS on OTP service with confirmation via Premium SMS or as mailing message on Bulk SMS service, or as MT SMS as rebill on Subscription service with confirmation via MO SMS;
-* **withdrawal**, withdrawal funds to your external account.
+* **[mobile_subscription_order](Additional-parameters-of-notifications-in-Subscription-service)**, subscription/unsubscription orders, and rebills of Subscriber;
+* **[otp](Additional-parameters-of-notifications-in-OTP-service)**, OTP with Click/PIN/SMS-Reply/USSD confirmation;
+* **[penalty](Additional-parameters-of-notifications-on-Penalty)**, deduction of funds due to fraud;
+* **[refill](Additional-parameters-of-notifications-on-Refill)**, refill of your account;
+* **[sms_billing_message](Additional-parameters-of-notifications-in-Premium-SMS-service)**, MO SMS on OTP service with confirmation via Premium SMS;
+* **[sms_sending_message](Additional-parameters-of-notifications-in-sending-of-a-reply-on-Premium-SMS-service)**, MT SMS as a reply message for MO SMS on OTP service with confirmation via Premium SMS or as mailing message on Bulk SMS service, or as MT SMS as rebill on Subscription service with confirmation via MO SMS;
+* **[withdrawal](Additional-parameters-of-notifications-on-Withdrawal)**, withdrawal funds to your external account.
 
 **Available values of "state" parameter:**
 * **complaint**
