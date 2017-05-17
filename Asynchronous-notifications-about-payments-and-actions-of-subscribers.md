@@ -24,7 +24,7 @@ You can use different endpoints for different projects as well common endpoint f
 * **http-post-json**, via POST HTTP request (parameters format: JSON);
 * **http-post-xml**, via POST HTTP request (parameters format: XML);
 * **off**, no notification;
-* **smpp**, via SMMP channel, set individually;
+* **smpp**, via SMPP channel, set individually;
 * **smtp**, via sending a mail in which all the parameters of payment are stated;
 
 **Common parameters sent with a notification:**
