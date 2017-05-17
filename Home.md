@@ -10,5 +10,5 @@ All services have HTTP(S) APIs for making connectivity with partners and end use
 * format of all timestamps is "**YYYY-MM-DD HH:MM:SS UTC**"
 * all phone numbers is full worldwide numeric strings like "**12345678901**"
 * resources with **CRUD** actions placed on **REST** routing map (with using **_method=delete** for **DELETE** action)
-* country identifiers is in **ISO Alpha-2** format (2 symbols)
+* country identifiers is in **ISO 3166 Alpha-2** format (2 symbols)
 * currency identifiers is in **ISO 4217** format (3 symbols)
