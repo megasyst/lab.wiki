@@ -1,6 +1,6 @@
 **Subscription service separated by the confirmation method:**
 * [via Click](Subscription-via-click-on-the-landing-page-approved-by-the-mobile-provider) on the landing page approved by the mobile provider
-* [via filling PIN](Subscription-via-PIN) on your landing page
+* [via PIN](Subscription-via-PIN) on your landing page
 * [via Premium SMS](Subscription-via-Premium-SMS) with a keyword configured in the project
 * [via SMS reply](Subscription-via-SMS-reply) on the welcome message
 
