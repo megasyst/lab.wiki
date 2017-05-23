@@ -1,1 +1,19 @@
-Provides by request.
+The end user returns to your Callback URL with results of the subscription process and parameters that you have sent in the subscription request.
+
+Common parameters is:
+* **action = subscribe**
+* **mode** - method of confirmation (click, pin, sms)
+* **msisdn** - phone number
+* **state** - results of the subscription process
+
+Values of «state» field:
+* **ALREADY_SUBSCRIBED** - end user already subscribed (you need give the content/service to him)
+* **PIN_REJECTED** - PIN is wrong (the end user need to fill the **pin** parameter with a correct value for your subscription request)
+* **PIN_WAITING** - no PIN (the end user need to fill the **pin** parameter with a correct value for your subscription request)
+* **SUBSCRIPTION_ACCEPTED** - end user successfully subscribed (you need give the content/service to him)
+* **SUBSCRIPTION_REJECTED** - try of subscription was rejected (anyway you can try again later)
+* **SUBSCRIPTION_WAITING** - end user successfully subscribed (you need give the content/service to him)
+* **UNKNOWN_ERROR** - unknown error
+* **UNKNOWN_MSISDN** - no phone number or it's wrong (you need add the **msisdn** parameter to your subscription request)
+* **UNKNOWN_PROJECT** - no project name or it's wrong (you need add the **project** parameter to your subscription request)
+* **UNKNOWN_USER** - unrecognized end user (we can't recognize a method for making a subscription by a MSISDN/IP of end user)
