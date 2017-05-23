@@ -1,4 +1,4 @@
-The end user returns to your Callback URL with results of the subscription process and parameters that you have sent in the subscription request.
+The end user returns to your `Callback URL` with results of the subscription process and parameters that you have sent in the subscription request.
 
 Common parameters is:
 * **action = subscribe**
