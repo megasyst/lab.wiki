@@ -7,6 +7,7 @@ Common parameters is:
 
 Values of **state** field:
 * **ACCEPTED** - end user successfully paid via `mode=pin` (you need give the content/service to him)
+* **NOT_AVAILABLE** - the purchasing is not available for this end user
 * **PIN_REJECTED** - PIN is wrong (the end user need to fill the **pin** parameter with a correct value for your purchase request)
 * **PIN_WAITING** - no PIN (the end user need to fill the **pin** parameter with a correct value for your purchase request)
 * **REJECTED** - try of purchasing was rejected (anyway you can try again later)
