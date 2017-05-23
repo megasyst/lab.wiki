@@ -17,3 +17,5 @@ Values of **state** field:
 * **UNKNOWN_MSISDN** - no phone number or it's wrong (you need add the **msisdn** parameter to your subscription request)
 * **UNKNOWN_PROJECT** - no project name or it's wrong (you need add the **project** parameter to your subscription request)
 * **UNKNOWN_USER** - unrecognized end user (we can't recognize a method for making a subscription by a MSISDN/IP of end user)
+
+**!!!** Anyway for a billing purposes we recommend to use only the state fro asynchronous [notifications](Asynchronous-notifications-about-payments-and-actions-of-subscribers)
