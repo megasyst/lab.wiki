@@ -8,6 +8,7 @@ Common parameters is:
 
 Values of **state** field:
 * **ALREADY_SUBSCRIBED** - end user already subscribed (you need give the content/service to him)
+* **NOT_AVAILABLE** - the purchasing is not available for this end user
 * **PIN_REJECTED** - PIN is wrong (the end user need to fill the **pin** parameter with a correct value for your subscription request)
 * **PIN_WAITING** - no PIN (the end user need to fill the **pin** parameter with a correct value for your subscription request)
 * **SUBSCRIPTION_ACCEPTED** - end user successfully subscribed via `mode=pin` (you need give the content/service to him)
