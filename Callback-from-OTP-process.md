@@ -6,14 +6,14 @@ Common parameters is:
 * **state** - results of the purchase process
 
 Values of **state** field:
+* **ACCEPTED** - end user successfully paid via `mode=pin` (you need give the content/service to him)
 * **PIN_REJECTED** - PIN is wrong (the end user need to fill the **pin** parameter with a correct value for your purchase request)
 * **PIN_WAITING** - no PIN (the end user need to fill the **pin** parameter with a correct value for your purchase request)
-* **ACCEPTED** - end user successfully paid via `mode=pin` (you need give the content/service to him)
 * **REJECTED** - try of purchasing was rejected (anyway you can try again later)
-* **WAITING** - end user successfully paid via `mode=click` (you need give the content/service to him)
 * **UNKNOWN_ERROR** - unknown error
 * **UNKNOWN_MSISDN** - no phone number or it's wrong (you need add the **msisdn** parameter to your purchase request)
 * **UNKNOWN_PROJECT** - no project name or it's wrong (you need add the **project** parameter to your purchase request)
 * **UNKNOWN_USER** - unrecognized end user (we can't recognize a method for making a purchase by a MSISDN/IP of end user)
+* **WAITING** - end user successfully paid via `mode=click` (you need give the content/service to him)
 
 **!!!** Anyway for billing purposes we recommend to use only the state from asynchronous [notifications](Asynchronous-notifications-about-payments-and-actions-of-subscribers)
