@@ -6,7 +6,7 @@ Common parameters is:
 * **msisdn** - phone number
 * **state** - results of the subscription process
 
-Values of «state» field:
+Values of **state** field:
 * **ALREADY_SUBSCRIBED** - end user already subscribed (you need give the content/service to him)
 * **PIN_REJECTED** - PIN is wrong (the end user need to fill the **pin** parameter with a correct value for your subscription request)
 * **PIN_WAITING** - no PIN (the end user need to fill the **pin** parameter with a correct value for your subscription request)
