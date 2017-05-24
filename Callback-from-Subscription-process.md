@@ -2,6 +2,8 @@ The end user returns to your **Callback URL** with results of the subscription p
 
 Common parameters is:
 * **action = subscribe**
+* **country** - country code in [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) notation
+* **id** - unique identifier of the order
 * **mode** - method of confirmation (`click`, `pin`)
 * **msisdn** - phone number
 * **state** - results of the subscription process
