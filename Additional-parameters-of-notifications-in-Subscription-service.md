@@ -8,9 +8,7 @@ For _service=mobile_subscription_order_ we send additional _mobile_subscription_
 * **native_id** - your transaction identifier imported from the purchase URL (for mode = click|pin)
 * **sn** - shortcode (for mode = sms|sms_reply)
 
-## Examples of notifications
-
-### Subscription by SMS with daily rebills
+### Example of notification for a subscription via SMS with daily rebills
 
 For methods **http-get**, **http-post**:
 
@@ -24,7 +22,7 @@ For method **http-json**:
 {"amount":0.0, "country":"COUNTRY_CODE", "created_at":"YYYY-MM-DD HH:MM:SS UTC", "currency":"CURRENCY_CODE", "id":"UNIQUE_DIGITAL_IDENTIFIER", "project":"PROJECT_IDENTIFIER", "provider":"CARRIER_IDENTIFIER", "quantity":1, "service":"mobile_subscription_order", "state":"paid", "updated_at":"YYYY-MM-DD HH:MM:SS UTC", "mobile_subscription_order":{"action":"subscription", "interval":"day", "mode":"sms", "msisdn":"MSISDN", "has_resubscriptions":false,"body":"SMS_BODY", "sn":"SHORT_CODE"}}
 `
 
-**Unsubscription**:
+### Example of notification for an unsubscription
 
 For methods **http-get**, **http-post**:
 
@@ -38,7 +36,7 @@ For method **http-json**:
 {"amount":0.0,"country":"COUNTRY_CODE", "created_at":"YYYY-MM-DD HH:MM:SS UTC", "currency":"CURRENCY_CODE", "id":"UNIQUE_DIGITAL_IDENTIFIER", "project":"PROJECT_IDENTIFIER", "provider":"CARRIER_IDENTIFIER", "quantity":1,"service":"mobile_subscription_order", "state":"paid", "updated_at":"YYYY-MM-DD HH:MM:SS UTC", "mobile_subscription_order":{"action":"unsubscription", "interval":"day", "mode":"sms", "msisdn":"MSISDN", "has_resubscriptions":false,"body":"SMS_BODY", "sn":"SHORT_CODE"}}
 `
 
-**Succesful payment**:
+### Example of notification for a succesful payment
 
 For methods **http-get**, **http-post**:
 
