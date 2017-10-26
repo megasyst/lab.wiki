@@ -14,9 +14,9 @@ For _service=mobile_subscription_order_ we send additional _mobile_subscription_
 
 For methods **http-get**, **http-post**:
 
-`
+``
 amount=0.0&country=COUNTRY_CODE&created_at=YYYY-MM-DD+HH%3AMM%3ASS+UTC&currency=CURRENCY_CODE&id=UNIQUE_DIGITAL_IDENTIFIER&project=PROJECT_IDENTIFIER&provider=CARRIER_IDENTIFIER&quantity=1&service=mobile_subscription_order&state=paid&updated_at=YYYY-MM-DD+HH%3AMM%3ASS+UTC&mobile_subscription_order=%7B%22action%22%3D%3E%22subscription%22%2C+%22interval%22%3D%3E%22day%22%2C+%22mode%22%3D%3E%22sms%22%2C+%22msisdn%22%3D%3E%22MSISDN%22%2C+%22has_resubscriptions%22%3D%3Efalse%2C+%22body%22%3D%3E%22SMS_BODY%22%2C+%22sn%22%3D%3E%22SHORT_CODE%22%7D
-`
+``
 
 For method **http-json**:
 
