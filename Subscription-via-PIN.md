@@ -7,6 +7,6 @@
 * you [redirect](Common-Subscription-URL) Subscriber to Megasyst's common `Subscription URL` with `msisdn`, `project` and `pin` parameters
 * Megasyst approves or rejects the PIN and [redirect](Callback-from-Subscription-process) the Subscriber to your `Callback URL` with `state = SUBSCRIPTION_ACCEPTED|SUBSCRIPTION_WAITING|PIN_REJECTED`
 * Subscriber gets access to the service
-* Megasyst sends notifications of all events (subscription order status changes, payments) to your server
+* Megasyst sends [notifications](Asynchronous-notifications-about-payments-and-actions-of-subscribers) of all events (subscription order status changes, payments) to your server
 
 Also you can read about other subscription methods available in [Subscriptions API](Subscriptions-API).
