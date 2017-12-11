@@ -40,4 +40,9 @@ Megasyst's platform forwards the reply to the Customer and sends you notificatio
 or 
 
 3) The notification in "purchase" mode without successful charging confirmation:
-{ "amount": 1.0, "country": "kz", "currency": "rub", "id": "222222", "project": "start", "provider": "kcell", "quantity": 1, "service": "sms_sending_message", **"state": "rejected"**, "updated_at": "2018-01-01 00:00:00 UTC", "sms_billing_message": {"id": "111111" }, "sms_sending_message": { "body": "Your password: 123456", "msisdn": "77110000000", "sn": "7788" } }
+{ "amount": 1.0, "country": "kz", "currency": "rub", "id": "222222", "project": "start", "provider": "kcell", "quantity": 1, "service": "sms_sending_message", **"state": "rejected"**, "updated_at": "2018-01-01 00:00:00 UTC", "sms_billing_message": {"id": "111111" }, "sms_sending_message": { "body": "Your password: 123456", "msisdn": "77110000000", "sn": "7788" } }.
+
+Let us know if you have any questions.
+
+Tech.Team
+Megasyst
