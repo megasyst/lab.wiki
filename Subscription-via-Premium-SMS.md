@@ -1,6 +1,7 @@
 **Common algorithm**
-* Subscriber see instructions for subscription and unsubscription, and service agreement on your landing page
-* Subscriber sends an SMS with a keyword (message format: "KEYWORD AND ANY TEXT", in some cases an additional prefix is to be added before keyword);
-* Megasyst receives a message and sends a [notification](https://github.com/megasyst/lab/wiki/Asynchronous-notifications-about-payments-and-actions-of-subscribers) to you , this notification contains zero amount of payment because MO-SMS is free;
-* Megasyst sends a welcome message to the Subscriber;
-* Megasyst sends [notifications](https://github.com/megasyst/lab/wiki/Asynchronous-notifications-about-payments-and-actions-of-subscribers) to you about all rebills with its statuses and unsubscription orders.
+* The Customer should send an SMS  with a Keyword to Premium short code with a subscription request(example text:  START SUBSCR to 7788);
+Megasyst's platform sends a notification with all additional parameters to the Partner(you);
+* Partner(you) should reply on this request with a text/link/code of the requested service up to 60 seconds(depends on country/network or service terms) or the static answer will be sent to Customer;
+* Megasyst receives a message and sends a [notification](https://github.com/megasyst/lab/wiki/Asynchronous-notifications-about-payments-and-actions-of-subscribers) to Partner(you);
+* Megasyst sends a welcome message to the Customer;
+* Megasyst sends [notifications](https://github.com/megasyst/lab/wiki/Asynchronous-notifications-about-payments-and-actions-of-subscribers) to Partner(you) information of charging attempts and unsubscription request.
