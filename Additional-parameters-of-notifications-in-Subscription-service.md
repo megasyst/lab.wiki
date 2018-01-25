@@ -10,6 +10,14 @@ For _service=mobile_subscription_order_ we send additional _mobile_subscription_
 
 ### Example of notification for a subscription via SMS with daily rebills
 
+Specific fields:
+
+* amount=0
+* state=paid (for accepted subscription)
+* mobile_subscription_order[action]=subscription
+* mobile_subscription_order[interval]=day
+* mobile_subscription_order[mode]=sms
+
 For methods **http-get**, **http-post**:
 
 `
@@ -24,6 +32,12 @@ For method **http-json**:
 
 ### Example of notification for an unsubscription
 
+Specific fields:
+
+* amount=0
+* state=paid (for accepted unsubscription)
+* mobile_subscription_order[action]=unsubscription
+
 For methods **http-get**, **http-post**:
 
 `
@@ -37,6 +51,12 @@ For method **http-json**:
 `
 
 ### Example of notification for a succesful payment
+
+Specific fields:
+
+* amount>0
+* state=paid (for accepted payment)
+* mobile_subscription_order[action]=payment
 
 For methods **http-get**, **http-post**:
 
