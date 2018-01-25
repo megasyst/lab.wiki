@@ -13,7 +13,7 @@ For _service=mobile_subscription_order_ we send additional _mobile_subscription_
 Specific fields:
 
 * amount=0
-* state=paid (for accepted subscription)
+* state=paid (for accepted subscription, state=rejected - for rejected subscription orders, state=waiting - for orders in a process of approvement)
 * mobile_subscription_order[action]=subscription
 * mobile_subscription_order[interval]=day
 * mobile_subscription_order[mode]=sms
@@ -55,7 +55,7 @@ For method **http-json**:
 Specific fields:
 
 * amount>0
-* state=paid (for accepted payment)
+* state=paid (for accepted payment, state=rejected - for rejected renewal payments, state=waiting - for a renewal payments in approvement process)
 * mobile_subscription_order[action]=payment
 
 For methods **http-get**, **http-post**:
