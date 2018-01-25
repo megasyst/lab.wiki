@@ -1,7 +1,7 @@
 **A Subscription service separated by the confirmation method:**
-* [via Click](Subscription-via-click-on-the-landing-page-approved-by-the-mobile-provider) on the landing page approved by the mobile provider
+* [via 1-click](Subscription-via-click-on-the-landing-page-approved-by-the-mobile-provider) on the landing page approved by the mobile provider
 * [via PIN](Subscription-via-PIN) on your landing page
-* [via Premium SMS](Subscription-via-Premium-SMS) with a keyword configured in the project
+* [via short code](Subscription-via-Premium-SMS) with a keyword configured in the project
 
 **Common algorithm:**
 * The Customer visits Partner's(your) landing page and request a subscription service via Click/PIN(Wi-Fi)/Click2SMS(MO) flows;
