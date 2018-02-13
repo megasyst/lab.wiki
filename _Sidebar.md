@@ -9,5 +9,9 @@
 
 * [Notifications](Asynchronous-notifications-about-payments-and-actions-of-subscribers)
 
+* [Additional parameters of notifications in subscriptions](Additional-parameters-of-notifications-in-Subscription-service)
+
 ***
+* [Megasyst](http://megasyst.com)
+* [Megasyst dashboard](https://my.megasyst.com)
 * [Twitter channel](https://twitter.com/megasyst)
