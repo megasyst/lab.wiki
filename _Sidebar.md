@@ -7,5 +7,7 @@
 
 * [Bulk SMS API](Bulk-SMS-API)
 
+* [Notifications](Asynchronous-notifications-about-payments-and-actions-of-subscribers)
+
 ***
 * [Twitter channel](https://twitter.com/megasyst)
