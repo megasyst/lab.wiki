@@ -1,1 +1,2 @@
-![](https://my.megasyst.com/images/logo.png)
+© Megasyst mobile monetization platform since 2004. 
+All rights reserved.
