@@ -8,7 +8,7 @@ For _service=mobile_subscription_order_ we send additional _mobile_subscription_
 * **native_id** - your transaction identifier imported from the purchase URL (for mode = click|pin)
 * **sn** - shortcode (for mode = sms|sms_reply)
 
-### Example of notification for a subscription via SMS with daily rebills
+### Example of notification for a subscription via Click/PIN/SMS with daily rebills
 
 Specific fields:
 
@@ -18,7 +18,9 @@ Specific fields:
   * or, state=waiting (for orders in approvement process)
 * mobile_subscription_order[action]=subscription
 * mobile_subscription_order[interval]=day
-* mobile_subscription_order[mode]=sms
+* mobile_subscription_order[mode]=click|pin|sms
+* mobile_subscription_order[body]="MO SMS TEXT" (only for SMS flow)
+* mobile_subscription_order[ip]="IP.IP.IP.IP" (only for Click&PIN flows)
 
 For methods **http-get**, **http-post**:
 
