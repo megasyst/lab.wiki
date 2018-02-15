@@ -17,10 +17,10 @@ Specific fields:
   * or, state=rejected (for rejected subscription orders)
   * or, state=waiting (for orders in approvement process)
 * mobile_subscription_order[action]=subscription
-* mobile_subscription_order[interval]=day
-* mobile_subscription_order[mode]=click|pin|sms
 * mobile_subscription_order[body]="MO SMS TEXT" (only for SMS flow)
+* mobile_subscription_order[interval]=day
 * mobile_subscription_order[ip]="IP.IP.IP.IP" (only for Click&PIN flows)
+* mobile_subscription_order[mode]=click|pin|sms
 
 For methods **http-get**, **http-post**:
 
