@@ -4,8 +4,8 @@
 * [MO(click2SMS) flow](MO(click2SMS)-flow-subscription) with a keyword configured in the project
 
 **Common algorithm:**
-* The customer visits Partner's(your) landing page and request a subscription service via Click/PIN(Wi-Fi)/Click2SMS(MO) flows;
-* The customer confirms the request with an available confirmation method(1-click opt-in, 2-clicks opt-in/PIN submit/USSD opt-in);
+* A customer visits your landing page and request a subscription service via Click/PIN(Wi-Fi)/Click2SMS(MO) flows;
+* A customer should confirm the subscription request, using an available confirmation method(1-click opt-in, 2-clicks opt-in/PIN submit/USSD opt-in);
 * We send a [notifications](Asynchronous-notifications-about-payments-and-actions-of-subscribers) to your server with additional information;
 * Customer receives a welcome SMS with service information; 
 * You provide the service to a new customer;
