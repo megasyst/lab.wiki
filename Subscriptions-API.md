@@ -6,6 +6,6 @@
 **Common algorithm:**
 * The customer visits Partner's(your) landing page and request a subscription service via Click/PIN(Wi-Fi)/Click2SMS(MO) flows;
 * The customer confirms the request with an available confirmation method(1-click opt-in, 2-clicks opt-in/PIN submit/USSD opt-in);
-* We send a [notifications](Asynchronous-notifications-about-payments-and-actions-of-subscribers)to your server with additional information;
+* We send a [notifications](Asynchronous-notifications-about-payments-and-actions-of-subscribers) to your server with additional information;
 * Customer receives a welcome SMS with service information; 
 * You provide the service to a new customer;
