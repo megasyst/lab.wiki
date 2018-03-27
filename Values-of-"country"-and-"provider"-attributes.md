@@ -376,7 +376,7 @@ Represented as alphabetic strings in lower case and described in [ISO 3166-1 Alp
 | 3mob | 3Mob (Utel) |
 | kievstar | Kievstar |
 | life | LifeCell |
-| mts | MTS |
+| mts | Vodafone (MTS) |
 
 ### United Arab Emirates
 
