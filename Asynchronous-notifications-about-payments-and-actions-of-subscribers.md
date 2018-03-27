@@ -30,7 +30,7 @@ You can use different endpoints for different projects as well common endpoint f
 **Common parameters sent with a notification:**
 * **amount**, an amount of payment (positive value - crediting of your account, negative amount - debiting from your account);
 * **created_at**, time of payment creation;
-* **country**, 2-character identifier of a country (for example: "kz");
+* **[country](Values-of-country-and-provider-attributes)**, 2-character identifier of a country (for example: "ru", "kz", "az" );
 * **currency**, 3-character identifier of a currency of payment (for example: "kzt");
 * **id**, unique string identifier of payment;
 * **project**, identifier of a project;
