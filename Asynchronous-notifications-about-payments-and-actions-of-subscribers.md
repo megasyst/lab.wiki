@@ -34,7 +34,7 @@ You can use different endpoints for different projects as well common endpoint f
 * **currency**, 3-character identifier of a currency of payment (for example: "kzt");
 * **id**, unique string identifier of payment;
 * **project**, identifier of a project;
-* **provider**, identifier of a mobile provider;
+* **[provider](Values-of-country-and-provider-attributes)**, identifier of a mobile provider;
 * **quantity**, number of goods/services; 
 * **service**, identifier of the service (for example: "sms_billing_message");
 * **state**, status of the payment (for example: "paid");
