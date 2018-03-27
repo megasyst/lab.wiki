@@ -13,14 +13,6 @@ Represented as alphabetic strings in lower case and described in [ISO 3166-1 Alp
 | ucom | Ucom |
 | vivacell | VivaCell (MTS) |
 
-### Bahrein
-
-| Value | Description |
-| --- | --- |
-| batelco | Batelco |
-| viva | Viva |
-| zain | Zain |
-
 ### Azerbaijan
 
 | Value | Description |
@@ -28,6 +20,14 @@ Represented as alphabetic strings in lower case and described in [ISO 3166-1 Alp
 | azercell | AzerCell |
 | azerfon | Azerfon (Nar Mobile) |
 | bakcell | BakCell |
+
+### Bahrein
+
+| Value | Description |
+| --- | --- |
+| batelco | Batelco |
+| viva | Viva |
+| zain | Zain |
 
 ### Bangladesh
 
