@@ -11,7 +11,7 @@
 
 * [Additional parameters of notifications in subscriptions](Additional-parameters-of-notifications-in-Subscription-service)
 
-* [Values countries and carriers/MNOs/providers](Values-of-country-and-provider-attributes)
+* [Values of countries and carriers/MNOs/providers](Values-of-country-and-provider-attributes)
 
 ***
 * [Megasyst](http://megasyst.com)
