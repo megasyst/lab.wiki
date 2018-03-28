@@ -2,7 +2,7 @@
 
 Represented as alphabetic strings in lower case and described in [ISO 3166-1 Alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) format.
 
-# Provider codes by countries
+# Provider/MNO/Carrier codes by countries
 
 ### Armenia
 
