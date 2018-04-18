@@ -12,7 +12,7 @@
 
 Please add IP **`89.111.58.22`** to your whitelist.
 
-On the reply of the notification we are wait from you **`HTTP 200`** status otherwise we will retry this request later with an exponential backoff using the formula (retry_count ** 4) + 15 + (rand(30) * (retry_count + 1)) (i.e. 15, 16, 31, 96, 271, ... seconds + a random amount of time). It will perform 5 retries over approximately 10 minutes. Assuming you deploy a bug fix within that time, the notification will get retried and successfully processed. After 5 times, we will move that notification to the manual queue, assuming that it will need manual intervention to work.
+On the reply of the notification we are wait from you **`HTTP 200`** status within 5 seconds otherwise we will retry this request later with an exponential backoff using the formula (retry_count ** 4) + 15 + (rand(30) * (retry_count + 1)) (i.e. 15, 16, 31, 96, 271, ... seconds + a random amount of time). It will perform 5 retries over approximately 10 minutes. Assuming you deploy a bug fix within that time, the notification will get retried and successfully processed. After 5 times, we will move that notification to the manual queue, assuming that it will need manual intervention to work.
 
 You can use different endpoints for different projects as well common endpoint for all notifications.
 
