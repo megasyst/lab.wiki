@@ -54,7 +54,7 @@ For method **http-json**:
 {"amount":0.0,"country":"COUNTRY_CODE", "created_at":"YYYY-MM-DD HH:MM:SS UTC", "currency":"CURRENCY_CODE", "id":"UNIQUE_DIGITAL_IDENTIFIER", "project":"PROJECT_IDENTIFIER", "provider":"CARRIER_IDENTIFIER", "quantity":1,"service":"mobile_subscription_order", "state":"paid", "updated_at":"YYYY-MM-DD HH:MM:SS UTC", "mobile_subscription_order":{"action":"unsubscription", "interval":"day", "mode":"sms", "msisdn":"MSISDN", "has_resubscriptions":false,"body":"SMS_BODY", "sn":"SHORT_CODE"}}
 `
 
-### Example of notification for a succesful payment
+### Example of notification for a successful payment
 
 Specific fields:
 
