@@ -12,6 +12,8 @@ POST api.megasyst.com/sms/sending/messages.json
 * **errors**, optional array of errors
 * **notices**, optional array of system notices
 
+Megasyst sends [notifications](Asynchronous-notifications-about-payments-and-actions-of-subscribers) to Partner's (your) server with all information about payments and delivery statuses;
+
 Example
 -------
 
