@@ -7,3 +7,4 @@ For _service=sms_sending_message_ we send additional _sms_sending_message_ and _
 * **body** - content of the MO SMS
 * **msisdn** - phone number
 * **sn** - shortcode
+* **status** - delivery status (if exists)
