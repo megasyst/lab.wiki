@@ -20,8 +20,8 @@ Specific fields:
 * mobile_subscription_order[agent]="User Agent" (if available)
 * mobile_subscription_order[body]="MO SMS TEXT" (only for SMS flow)
 * mobile_subscription_order[interval]=day
-* mobile_subscription_order[ip]="IP.IP.IP.IP" (only for Click&PIN flows)
-* mobile_subscription_order[mode]=click|pin|sms
+* mobile_subscription_order[ip]="IP.IP.IP.IP" (only for Click & WiFi(PIN) flows)
+* mobile_subscription_order[mode]=click/pin/sms
 * mobile_subscription_order[software]="android.application.identifier" (if available)
 
 For methods **http-get**, **http-post**:
