@@ -8,7 +8,7 @@ For _service=mobile_subscription_order_ we send additional _mobile_subscription_
 * **native_id** - your transaction identifier imported from the purchase URL (for mode = click|pin)
 * **sn** - shortcode (for mode = sms|sms_reply)
 
-### Example of notification for a subscription via Click/PIN/SMS with daily rebills
+### Example of notification for a subscription via Click/PIN/SMS with renewals(daily)
 
 Specific fields:
 
