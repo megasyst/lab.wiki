@@ -2,7 +2,7 @@
 
 **Subscription URL format:** 
 
-`89.111.58.81/subscribe?project=...&msisdn=...&your_parameter1=...`
+`api.mobik.info/subscribe?project=...&msisdn=...&your_parameter1=...`
 
 **Parameters:**
 * **callback** - custom callback URL (not required)
