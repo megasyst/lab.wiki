@@ -11,7 +11,7 @@
 * **pin** - PIN-code (required in the second confirmation phase only for `mode = pin`)
 
 You can add any other parameters that we will add to the callback request.
-For every project you can specify a special tracking parameter that will be provided in notification requests as **native_id**.
+For every project you can specify a special tracking parameter which will be provided in notification requests as **native_id**.
 
 Important.
 Megasyst recommends to secure your users's connections with HTTPS protocol.
