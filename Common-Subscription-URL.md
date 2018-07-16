@@ -12,3 +12,7 @@
 
 You can add any other parameters that we will add to the callback request.
 For every project you can specify a special tracking parameter that will be provided in notification requests as **native_id**.
+
+Important.
+Megasyst recommends to secure your users's connections with HTTPS protocol.
+Read more [about it](https://support.google.com/webmasters/answer/6073543?hl=en).
