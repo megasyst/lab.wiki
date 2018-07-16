@@ -17,5 +17,5 @@ For every project you can specify a special tracking parameter which will be pro
 
 ***
 **Important:**
-Megasyst recommends to secure your users's connections with HTTPS protocol.
+Megasyst recommends to secure your connections with HTTPS protocol.
 Read more [about it](https://support.google.com/webmasters/answer/6073543?hl=en).
