@@ -11,4 +11,4 @@
 * **pin** - PIN-code (required in the second confirmation phase only for `mode = pin`)
 
 You can add any other parameters that we will add to the callback request.
-For every project you can specify one parameter that we also will send in notification requests as **native_id**.
+For every project you can specify a special tracking parameter that will be provided in notification requests as **native_id**.
