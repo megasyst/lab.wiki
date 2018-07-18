@@ -37,7 +37,7 @@ You can use different endpoints for different projects as well common endpoint f
 * **[provider](Values-of-country-and-provider-attributes)**, identifier of a mobile provider;
 * **quantity**, number of goods/services; 
 * **service**, identifier of the service (for example: "sms_billing_message");
-* **state**, status of the payment (for example: "paid");
+* **status**, status of the payment (for example: "successful");
 * **updated_at**, time of last changes of the payment;
 
 **Available values of "service" parameter (also for every type of "service" we send additional parameters that you can see by links on values):**
@@ -49,11 +49,11 @@ You can use different endpoints for different projects as well common endpoint f
 * **[sms_sending_message](Additional-parameters-of-notifications-in-sending-of-a-reply-on-Premium-SMS-service)**, MT SMS as a reply message for MO SMS on OTP service with confirmation via Premium SMS or as mailing message on Bulk SMS service, or as MT SMS as rebill on Subscription service with confirmation via MO SMS;
 * **[withdrawal](Additional-parameters-of-notifications-on-Withdrawal)**, withdrawal funds to your external account.
 
-**Available values of "state" parameter:**
+**Available values of "status" parameter:**
 * **complaint**
 * **free**
 * **overlimit**
-* **paid**
+* **successful**
 * **rejected**
 * **waiting**
 
