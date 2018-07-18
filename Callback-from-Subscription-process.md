@@ -6,7 +6,7 @@ Common parameters is:
 * **id** - unique identifier of the order
 * **mode** - method of confirmation (`click`, `pin`)
 * **msisdn** - phone number
-* **state** - results of the subscription process
+* **status** - results of the subscription process
 
 Values of **state** field:
 * **ALREADY_SUBSCRIBED** - end user already subscribed (you need give the content/service to him)
@@ -16,6 +16,8 @@ Values of **state** field:
 * **SUBSCRIPTION_ACCEPTED** - end user successfully subscribed via `mode=pin` (you need give the content/service to him)
 * **SUBSCRIPTION_REJECTED** - try of subscription was rejected (anyway you can try again later)
 * **SUBSCRIPTION_WAITING** - end user successfully subscribed via `mode=click` (you need give the content/service to him)
+* **SUSPECTED_USER** - suspected end user
+* **TOO_FREQUENTLY** - filtered end user clicks by a frequency
 * **UNKNOWN_ERROR** - unknown error
 * **UNKNOWN_MSISDN** - no phone number or it's wrong (you need add the **msisdn** parameter to your subscription request)
 * **UNKNOWN_PROJECT** - no project name or it's wrong (you need add the **project** parameter to your subscription request)
