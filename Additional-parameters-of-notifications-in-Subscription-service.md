@@ -23,13 +23,11 @@ Specific fields:
 * mobile_subscription_order[interval]=day
 * mobile_subscription_order[ip]="IP.IP.IP.IP" (only for Click & WiFi(PIN) flows)
 * mobile_subscription_order[mode]=click/pin/sms
-* mobile_subscription_order[software]="android.application.identifier" (if available)
 
 For methods **http-get**, **http-post**:
 
 `
-amount=0.0&country=COUNTRY_CODE&created_at=YYYY-MM-DD+HH%3AMM%3ASS+UTC&currency=CURRENCY_CODE&id=UNIQUE_DIGITAL_IDENTIFIER&project=PROJECT_IDENTIFIER&provider=CARRIER_IDENTIFIER&quantity=1&service=mobile_subscription_order&status=successful&updated_at=YYYY-MM-DD+HH%3AMM%3ASS+UTC
-&mobile_subscription_order=%7B%22action%22%3D%3E%22subscription%22%2C+%22interval%22%3D%3E%22day%22%2C+%22mode%22%3D%3E%22sms%22%2C+%22msisdn%22%3D%3E%22MSISDN%22%2C+%22has_resubscriptions%22%3D%3Efalse%2C+%22body%22%3D%3E%22SMS_BODY%22%2C+%22sn%22%3D%3E%22SHORT_CODE%22%7D
+amount=0.0&country=COUNTRY_CODE&created_at=YYYY-MM-DD+HH%3AMM%3ASS+UTC&currency=CURRENCY_CODE&id=UNIQUE_DIGITAL_IDENTIFIER&project=PROJECT_IDENTIFIER&provider=CARRIER_IDENTIFIER&quantity=1&service=mobile_subscription_order&status=successful&updated_at=YYYY-MM-DD+HH:MM:SS+UTC&mobile_subscription_order=[action]=subscription&mobile_subscription_order[interval]=day&mobile_subscription_order[mode]=sms&mobile_subscription_order[msisdn]=MSISDN&mobile_subscription_order[has_resubscriptions]=false&mobile_subscription_order[body]=SMS_BODY&mobile_subscription_order[sn]=SHORT_CODE
 `
 
 For method **http-json**:
@@ -49,8 +47,7 @@ Specific fields:
 For methods **http-get**, **http-post**:
 
 `
-amount=0.0&country=COUNTRY_CODE&created_at=YYYY-MM-DD+HH%3AMM%3ASS+UTC&currency=CURRENCY_CODE&id=UNIQUE_DIGITAL_IDENTIFIER&project=PROJECT_IDENTIFIER&provider=CARRIER_IDENTIFIER&quantity=1&service=mobile_subscription_order&status=successful&updated_at=YYYY-MM-DD+HH%3AMM%3ASS+UTC
-&mobile_subscription_order=%7B%22action%22%3D%3E%22unsubscription%22%2C+%22interval%22%3D%3E%22day%22%2C+%22mode%22%3D%3E%22sms%22%2C+%22msisdn%22%3D%3E%22MSISDN%22%2C+%22has_resubscriptions%22%3D%3Efalse%2C+%22body%22%3D%3E%22SMS_BODY%22%2C+%22sn%22%3D%3E%22SHORT_CODE%22%7D
+amount=0.0&country=COUNTRY_CODE&created_at=YYYY-MM-DD+HH:MM:SS+UTC&currency=CURRENCY_CODE&id=UNIQUE_DIGITAL_IDENTIFIER&project=PROJECT_IDENTIFIER&provider=CARRIER_IDENTIFIER&quantity=1&service=mobile_subscription_order&status=successful&updated_at=YYYY-MM-DD+HH:MM:SS+UTC&mobile_subscription_order[action]=unsubscription&mobile_subscription_order[interval]=day&mobile_subscription_order[mode]=sms&mobile_subscription_order[msisdn]=MSISDN&mobile_subscription_order[has_resubscriptions]=false&mobile_subscription_order[body]=SMS_BODY&mobile_subscription_order[sn]=SHORT_CODE%7D
 `
 
 For method **http-json**:
@@ -72,8 +69,7 @@ Specific fields:
 For methods **http-get**, **http-post**:
 
 `
-amount=1.23&country=COUNTRY_CODE&created_at=YYYY-MM-DD+HH%3AMM%3ASS+UTC&currency=CURRENCY_CODE&id=UNIQUE_DIGITAL_IDENTIFIER&project=PROJECT_IDENTIFIER&provider=CARRIER_IDENTIFIER&quantity=1&service=mobile_subscription_order&status=successful&updated_at=YYYY-MM-DD+HH%3AMM%3ASS+UTC
-&mobile_subscription_order=%7B%22action%22%3D%3E%22payment%22%2C+%22id%22%3D%3E%22UNIQUE_DIGITAL_IDENTIFIER_OF_ORDER%22%2C+%22interval%22%3D%3E%22day%22%2C+%22mode%22%3D%3E%22sms%22%2C+%22msisdn%22%3D%3E%22MSISDN%22%2C+%22has_resubscriptions%22%3D%3Efalse%2C+%22body%22%3D%3E%22SMS_BODY%22%2C+%22sn%22%3D%3E%22SHORT_CODE%22%7D
+amount=1.23&country=COUNTRY_CODE&created_at=YYYY-MM-DD+HH:MM:SS+UTC&currency=CURRENCY_CODE&id=UNIQUE_DIGITAL_IDENTIFIER&project=PROJECT_IDENTIFIER&provider=CARRIER_IDENTIFIER&quantity=1&service=mobile_subscription_order&status=successful&updated_at=YYYY-MM-DD+HH:MM:SS+UTC&mobile_subscription_order[action]=payment&mobile_subscription_order[id]=UNIQUE_DIGITAL_IDENTIFIER_OF_ORDER&mobile_subscription_order[interval]=day&mobile_subscription_order[mode]=sms&mobile_subscription_order[msisdn]=MSISDN&mobile_subscription_order[has_resubscriptions]=false&mobile_subscription_order[body]=SMS_BODY&mobile_subscription_order[sn]=SHORT_CODE
 `
 
 For method **http-json**:
