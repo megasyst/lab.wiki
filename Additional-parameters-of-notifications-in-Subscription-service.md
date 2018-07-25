@@ -26,15 +26,15 @@ Specific fields:
 
 For methods **http-get**, **http-post**:
 
----
+`
 amount=0.0&country=COUNTRY_CODE&created_at=YYYY-MM-DD+HH%3AMM%3ASS+UTC&currency=CURRENCY_CODE&id=UNIQUE_DIGITAL_IDENTIFIER&project=PROJECT_IDENTIFIER&provider=CARRIER_IDENTIFIER&quantity=1&service=mobile_subscription_order&status=successful&updated_at=YYYY-MM-DD+HH:MM:SS+UTC&mobile_subscription_order=[action]=subscription&mobile_subscription_order[interval]=day&mobile_subscription_order[mode]=sms&mobile_subscription_order[msisdn]=MSISDN&mobile_subscription_order[has_resubscriptions]=false&mobile_subscription_order[body]=SMS_BODY&mobile_subscription_order[sn]=SHORT_CODE
-```
+`
 
 For method **http-json**:
 
-```
+`
 {"amount":0.0, "country":"COUNTRY_CODE", "created_at":"YYYY-MM-DD HH:MM:SS UTC", "currency":"CURRENCY_CODE", "id":"UNIQUE_DIGITAL_IDENTIFIER", "project":"PROJECT_IDENTIFIER", "provider":"CARRIER_IDENTIFIER", "quantity":1, "service":"mobile_subscription_order", "status":"successful", "updated_at":"YYYY-MM-DD HH:MM:SS UTC", "mobile_subscription_order":{"action":"subscription", "interval":"day", "mode":"sms", "msisdn":"MSISDN", "has_resubscriptions":false,"body":"SMS_BODY", "sn":"SHORT_CODE"}}
-```
+`
 
 ### Example of notification for an unsubscription
 
