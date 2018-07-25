@@ -5,8 +5,9 @@ For _service=mobile_subscription_order_ we send additional _mobile_subscription_
 * **id** - identifier of the subscription notification (for action = payment)
 * **mode** - confirmation method (click, pin, sms, sms_reply, ussd_reply)
 * **msisdn** - phone number of the customer
-* **native_id** - your transaction identifier imported from the purchase URL (for mode = click|pin)
 * **sn** - shortcode (for mode = sms|sms_reply)
+
+Also you will get your tracking id parameter from purchase URL if it was set in a project.
 
 ### Example of notification for a subscription via Click/PIN/SMS with renewals(daily)
 
