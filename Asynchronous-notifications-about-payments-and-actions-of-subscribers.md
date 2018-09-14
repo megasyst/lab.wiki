@@ -51,6 +51,7 @@ You can use different endpoints for different projects as well common endpoint f
 
 **Available values of "status" parameter:**
 * **complaint**
+* **credit**
 * **free**
 * **overlimit**
 * **successful**
