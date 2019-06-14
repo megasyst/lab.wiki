@@ -1,7 +1,7 @@
 **Common algorithm:**
 * A customer visits and checks subscription rules and a service agreement on a your landing page;
 * A customer enters his MSISDN (if customer on WiFi or IP does not belong the IP range, we provid you) and clicks to submit button;
-* You(Service-provider) [redirects](Common-Subscription-URL) a customer to Megasyst's common `Subscription URL` with `msisdn` and `project` parameters, also you can use `app` parameter as a hash of application for using [Google SMS verification API](https://developers.google.com/identity/sms-retriever/verify);
+* You(Service-provider) [redirects](Common-Subscription-URL) a customer to Megasyst's common `Subscription URL` with `msisdn` and `project` parameters, also you can use `app` parameter as a hash of application in order to use it together with verification API of third-party;
 * Megasyst sends to a customer an SMS with a PIN-code and [redirects](Callback-from-Subscription-process) you(Service-provider) `Callback URL` with `state = PIN_WAITING`;
 * A customer inputs a PIN-code on the landing page or in the application and clicks the submit button;
 * You(Service-provider) [redirects](Common-Subscription-URL) a cuustomer to Megasyst's common `Subscription URL` with `msisdn`, `project` and `pin` parameters;
