@@ -1,7 +1,7 @@
 **We provide three flows to subscribe a customer:**
 * [1-click flow](1-click-flow-subscription) on the landing page approved by the mobile provider
-* [PIN-submit(WiFi) flow](PIN-submit(WiFi)-flow-subscriptions) on your landing page
-* [SMS(MO) flow](SMS(MO)-flow-subscription) with a keyword configured in the project
+* [PIN-submit(WiFi) flow](MO(click2SMS)-flow-subscription) on your landing page
+* [SMS(MO) flow](MO(click2SMS)-flow-subscription) with a keyword configured in the project
 
 **Common algorithm:**
 * A customer visits your landing page and request a subscription service via 1-click/PIN-submit(WiFi)/MO(SMS) flows;
