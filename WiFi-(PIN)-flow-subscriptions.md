@@ -4,7 +4,7 @@
 * You(Service-provider) [redirects](Common-Subscription-URL) a customer to Megasyst's common `Subscription URL` with `msisdn` and `project` parameters, also you can use `app` parameter as a hash of application in order to use it together with verification API of third-party;
 * Megasyst sends to a customer an SMS with a PIN-code and [redirects](Callback-from-Subscription-process) you(Service-provider) `Callback URL` with `state = PIN_WAITING`;
 * A customer inputs a PIN-code on the landing page or in the application and clicks the submit button;
-* You(Service-provider) [redirects](Common-Subscription-URL) a cuustomer to Megasyst's common `Subscription URL` with `msisdn`, `project` and `pin` parameters;
+* You(Service-provider) [redirects](Common-Subscription-URL) a customer to Megasyst's common `Subscription URL` with `msisdn`, `project` and `pin` parameters;
 * Megasyst approves or rejects the PIN-code and [redirects](Callback-from-Subscription-process) you(Service-provider) `Callback URL` with `state = SUBSCRIPTION_ACCEPTED|SUBSCRIPTION_WAITING|PIN_REJECTED`.
 In case `state =SUBSCRIPTION_ACCEPTED`, customer receives a welcome SMS with service information;
 * A customer gets an access to the subscription service;
